@@ -1,6 +1,8 @@
 # runv
 
-A single-file HTML app that runs Ruby.wasm in the browser and shows both the program output and a Lumitrace-style annotated source view side by side.
+A single-file HTML app that runs Ruby.wasm in the browser and shows both the program output and a [Lumitrace](https://github.com/ko1/lumitrace/) -style annotated source view side by side.
+
+[Visit viewer](https://ko1.github.io/runv/)
 
 ## Goals
 - Run Ruby code in the browser and see STDOUT/STDERR immediately
@@ -32,7 +34,7 @@ A single-file HTML app that runs Ruby.wasm in the browser and shows both the pro
 ## Constraints / Notes
 - Opening `index.html` via `file://` will fail due to CORS; use a local server
 - No file I/O in the browser; everything runs in-memory
-- A minimal subset of Lumitrace is inlined into `index.html`
+- A minimal subset of [Lumitrace](https://github.com/ko1/lumitrace/) is inlined into `index.html`
 
 ## Usage
 ```bash
@@ -44,8 +46,8 @@ Open `http://localhost:8000/index.html` in your browser.
 ## Possible Next Steps
 - Adjust the Annotated view styling
 - Add layout ratios between Editor and Output
-- Move inline Lumitrace code into separate files
+- Move inline [Lumitrace](https://github.com/ko1/lumitrace/) code into separate files
 
 ---
 
-Built with Ruby.wasm, Prism, and inline Lumitrace logic.
+Built with Ruby.wasm, Prism, and inline [Lumitrace](https://github.com/ko1/lumitrace/) logic.
