@@ -26,6 +26,9 @@
       --line: #d9d1c6;
       --ok: #1f7a4f;
       --bad: #a6362a;
+      --editor-min: clamp(120px, 24vh, 320px);
+      --output-min: clamp(120px, 20vh, 160px);
+      --annotated-min: clamp(200px, 38vh, 360px);
       --mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
       --display: "Fraunces", "Georgia", serif;
       --sans: "Work Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -132,7 +135,7 @@
       width: 100%;
       border: 1px dashed var(--line);
       border-radius: 10px;
-      min-height: 360px;
+      min-height: var(--annotated-min);
       flex: 1;
       background: #fbfaf7;
     }
@@ -166,7 +169,7 @@
       position: relative;
       width: 100%;
       flex: 1;
-      min-height: 320px;
+      min-height: var(--editor-min);
       border: 1px solid var(--line);
       border-radius: 10px;
       background: #fbfaf7;
@@ -189,6 +192,7 @@
       position: relative;
       width: 100%;
       height: 100%;
+      min-height: 0;
       border: none;
       background: transparent;
       color: transparent;
@@ -199,7 +203,7 @@
 
     .editor {
       flex: 1;
-      min-height: 320px;
+      min-height: var(--editor-min);
     }
 
     .stdin {
@@ -211,6 +215,8 @@
       align-items: center;
       gap: 10px;
       justify-content: flex-end;
+      flex-shrink: 0;
+      margin-top: auto;
     }
 
     button {
@@ -238,7 +244,7 @@
       font-family: var(--mono);
       font-size: 12px;
       white-space: pre-wrap;
-      min-height: 160px;
+      min-height: var(--output-min);
       flex: 1;
       overflow: auto;
     }
